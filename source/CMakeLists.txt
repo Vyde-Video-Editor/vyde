@@ -1,1 +1,6 @@
-add_executable(vyde main.cpp)
+file(GLOB_RECURSE VYDE_SOURCES CONFIGURE_DEPENDS
+    ${CMAKE_CURRENT_SOURCE_DIR}/*.cpp
+    ${CMAKE_CURRENT_SOURCE_DIR}/*.h
+)
+
+add_executable(vyde ${VYDE_SOURCES})
